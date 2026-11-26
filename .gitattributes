@@ -53,3 +53,5 @@ package-lock.json linguist-generated
 
 # Third party fonts
 books/fonts/** linguist-vendored
+
+*.salam linguist-language=Salam linguist-detectable=true
